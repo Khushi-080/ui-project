@@ -4,7 +4,7 @@ import Pg1content from './pg1content'
 
 const Section1 = () => {
   return (
-    <div className='h-screen w-full bg-fuchsia-400'>
+    <div className='h-screen w-full '>
         <Navbar/>
         <Pg1content/>
     </div>
